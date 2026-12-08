@@ -126,3 +126,4 @@ wheel==0.47.0
 widgetsnbextension==4.0.16
 wrapt==2.5.0
 yfinance==1.7.0
+tabulate==0.10.0
